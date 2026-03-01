@@ -1,0 +1,8 @@
+# Excluding testing and sensitive data
+testing-data/
+test.json
+tmp.sh
+compose-testing.yml
+.env
+
+

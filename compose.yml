@@ -1,0 +1,11 @@
+---
+services:
+  kometa-homemaker:
+    build: .
+    container_name: kometa-homemaker
+    restart: "no"
+    user: "${PUID:-1000}:${PGID:-1000}" # Define this on your .env
+    env_file: .env
+    volumes:
+      - ./path-to-kometa-conf-dir:/config
+    network_mode: none
