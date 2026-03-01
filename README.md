@@ -22,6 +22,24 @@ It analyzes your existing collections and allows you to group them using an Ansi
 When Kometa runs shortly after, it reads these updated YAML files and updates your Plex Home screen as the same time.
 
 
+## Project tree
+```
+[sverbois@archlinux Kometa-HomeMaker]$ tree
+.
+├── compose.yml # Docker configuration file
+├── Dockerfile # Build file
+├── example # Folder with an example config
+│   ├── config.yml # Kometa config file
+│   ├── _khm_index_films.ini # Index created by this script
+│   ├── _khm_index_series_animes.ini
+│   ├── movies.yml
+│   └── shows.yml
+├── LICENCE
+├── README.md
+└── script.sh # The script itself
+```
+
+
 ## Quick Start
 
 ### 1. Requirements
